@@ -6,7 +6,7 @@ set "ROOT=%~dp0"
 if "%ROOT:~-1%"=="\" set "ROOT=%ROOT:~0,-1%"
 
 echo ============================================================
-echo   Digit AI - Handwritten Digit Recognition Launcher
+echo   numsy - Handwritten Digit Recognition Launcher
 echo ============================================================
 echo Project Root: %ROOT%
 echo.
@@ -16,7 +16,7 @@ echo.
 :: ------------------------------------------------------------
 if not exist "%ROOT%\backend" (
     echo [ERROR] Backend directory not found: "%ROOT%\backend"
-    echo Please ensure start.bat is located at the root of the Digit AI project.
+    echo Please ensure start.bat is located at the root of the numsy project.
     pause
     exit /b 1
 )
@@ -40,7 +40,7 @@ if not exist "%ROOT%\backend\venv\Scripts\uvicorn.exe" (
 
 if not exist "%ROOT%\frontend" (
     echo [ERROR] Frontend directory not found: "%ROOT%\frontend"
-    echo Please ensure start.bat is located at the root of the Digit AI project.
+    echo Please ensure start.bat is located at the root of the numsy project.
     pause
     exit /b 1
 )
@@ -75,7 +75,7 @@ if not errorlevel 1 (
     echo [INFO] Port 8000 is already in use. Skipping duplicate Backend launch.
 ) else (
     echo [START] Launching FastAPI Backend on http://127.0.0.1:8000 ...
-    start "Digit AI - Backend" cmd /k "title Digit AI - Backend && cd /d "%ROOT%\backend" && "%ROOT%\backend\venv\Scripts\uvicorn.exe" app.main:app --host 127.0.0.1 --port 8000"
+    start "numsy - Backend" cmd /k "title numsy - Backend && cd /d "%ROOT%\backend" && "%ROOT%\backend\venv\Scripts\uvicorn.exe" app.main:app --host 127.0.0.1 --port 8000"
 )
 
 :: ------------------------------------------------------------
@@ -86,14 +86,14 @@ if not errorlevel 1 (
     echo [INFO] Port 5173 is already in use. Skipping duplicate Frontend launch.
 ) else (
     echo [START] Launching React/Vite Frontend on http://localhost:5173 ...
-    start "Digit AI - Frontend" cmd /k "title Digit AI - Frontend && cd /d "%ROOT%\frontend" && npm run dev"
+    start "numsy - Frontend" cmd /k "title numsy - Frontend && cd /d "%ROOT%\frontend" && npm run dev"
 )
 
 :: ------------------------------------------------------------
 :: 4. Wait briefly for services to listen, then open browser
 :: ------------------------------------------------------------
 echo.
-echo Waiting for Digit AI services to become ready...
+echo Waiting for numsy services to become ready...
 set /a TRIES=0
 :wait_loop
 set /a TRIES+=1
@@ -110,7 +110,7 @@ goto wait_loop
 :services_ready
 echo.
 echo ============================================================
-echo   Digit AI is running!
+echo   numsy is running!
 echo   Frontend : http://localhost:5173
 echo   Backend  : http://127.0.0.1:8000
 echo   API Docs : http://127.0.0.1:8000/docs

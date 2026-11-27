@@ -201,7 +201,7 @@ def train_model():
 # ------------------------------------------------------------------
 if __name__ == '__main__':
     print("\n╔══════════════════════════════════════════════════════╗")
-    print("║     DIGIT AI — Model Training Script                ║")
+    print("║     numsy — Model Training Script                   ║")
     print("║     Handwritten Digit Recognition (MNIST)           ║")
     print("╚══════════════════════════════════════════════════════╝")
     train_model()

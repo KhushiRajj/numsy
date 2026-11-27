@@ -1,4 +1,4 @@
-"""FastAPI entry point for Digit AI API."""
+"""FastAPI entry point for numsy API."""
 
 import logging
 from fastapi import FastAPI, Request
@@ -16,7 +16,7 @@ logger = setup_logging()
 
 # Create FastAPI app
 app = FastAPI(
-    title="Digit AI API",
+    title="numsy API",
     description="API for handwritten digit recognition using a Feedforward Neural Network trained on MNIST",
     version="1.0.0",
 )
@@ -47,7 +47,7 @@ else:
 @app.on_event("startup")
 async def startup_event():
     """Load model on application startup."""
-    logger.info("Starting Digit AI API...")
+    logger.info("Starting numsy API...")
     model_service.load_model()
     if model_service.is_model_loaded():
         logger.info("Model loaded successfully on startup.")
@@ -59,7 +59,7 @@ async def startup_event():
 async def root():
     """Root endpoint."""
     return {
-        "message": "Digit AI API",
+        "message": "numsy API",
         "status": "running",
         "version": "1.0.0",
     }

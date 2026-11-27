@@ -1,4 +1,4 @@
-# Digit AI — Handwritten Digit Recognition Using Neural Network
+# numsy — Handwritten Digit Recognition Using Neural Network
 
 An end-to-end machine learning web application that recognizes handwritten digits (`0`–`9`) from a drawing canvas or uploaded image using a **TensorFlow/Keras Feedforward Neural Network** trained on the **MNIST** dataset, served via **FastAPI**, and visualized in a minimalist **React + Tailwind CSS** interface.
 
@@ -205,13 +205,13 @@ This will:
 
 You can launch the entire application (backend + frontend + browser) with a single click using `start.bat` in the project root:
 
-1. **Start Digit AI:** Double-click `start.bat` in the root folder.
+1. **Start numsy:** Double-click `start.bat` in the root folder.
    - It verifies that the backend virtual environment and frontend dependencies exist.
-   - It opens two separate terminal windows: **Digit AI - Backend** (`http://127.0.0.1:8000`) and **Digit AI - Frontend** (`http://localhost:5173`).
+   - It opens two separate terminal windows: **numsy - Backend** (`http://127.0.0.1:8000`) and **numsy - Frontend** (`http://localhost:5173`).
    - It waits for both servers to start and automatically opens `http://localhost:5173` in your default browser.
    - If either port (`8000` or `5173`) is already running, it safely skips launching a duplicate instance.
 2. **Use the Application:** Draw a digit on the canvas or upload an image, then click **Recognize Digit**.
-3. **Stop Digit AI:** Double-click `stop.bat` in the root folder (or close the **Digit AI - Backend** and **Digit AI - Frontend** terminal windows). `stop.bat` only stops processes belonging to Digit AI.
+3. **Stop numsy:** Double-click `stop.bat` in the root folder (or close the **numsy - Backend** and **numsy - Frontend** terminal windows). `stop.bat` only stops processes belonging to numsy.
 
 ---
 

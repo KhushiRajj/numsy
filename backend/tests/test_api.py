@@ -1,4 +1,4 @@
-"""Backend API Tests for Digit AI."""
+"""Backend API Tests for numsy."""
 
 import base64
 import io

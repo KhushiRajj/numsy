@@ -1,1 +1,1 @@
-# Digit AI Backend Application
+# numsy Backend Application

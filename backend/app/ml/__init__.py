@@ -1,1 +1,1 @@
-# Machine Learning module for Digit AI
+# Machine Learning module for numsy

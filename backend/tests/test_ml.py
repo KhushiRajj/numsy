@@ -1,4 +1,4 @@
-"""Machine Learning & Preprocessing Tests for Digit AI."""
+"""Machine Learning & Preprocessing Tests for numsy."""
 
 import base64
 import io
